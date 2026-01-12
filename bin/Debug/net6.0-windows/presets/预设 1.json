@@ -1,0 +1,15 @@
+{
+  "Name": "预设 1",
+  "TimeSlots": [
+    {
+      "Duration": 0.5,
+      "Frequency": 58.0,
+      "Intensity": 5.0
+    },
+    {
+      "Duration": 5.0,
+      "Frequency": 50.0,
+      "Intensity": 50.0
+    }
+  ]
+}

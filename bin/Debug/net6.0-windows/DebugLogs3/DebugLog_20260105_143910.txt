@@ -1,0 +1,2 @@
+﻿[2026-01-05 14:39:10.699] === 应用程序启动 ===
+[2026-01-05 14:39:10.701] 日志文件路径: X:\Software\MCRI_RAM\RAM100_PRISM_2 - 副本\RAM100_PRISM_2\bin\Debug\net6.0-windows\DebugLogs3\DebugLog_20260105_143910.txt

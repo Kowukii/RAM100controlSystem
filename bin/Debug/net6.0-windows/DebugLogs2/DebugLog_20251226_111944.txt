@@ -1,0 +1,26 @@
+﻿[2025-12-26 11:19:44.165] === 应用程序启动 ===
+[2025-12-26 11:19:44.167] 日志文件路径: X:\Software\MCRI_RAM\RAM100_PRISM_2 - 副本\RAM100_PRISM_2\bin\Debug\net6.0-windows\DebugLogs2\DebugLog_20251226_111944.txt
+[2025-12-26 11:19:44.170] 当前工作目录: X:\Software\MCRI_RAM\RAM100_PRISM_2 - 副本\RAM100_PRISM_2\bin\Debug\net6.0-windows
+[2025-12-26 11:19:44.173] AutoRightWidgetViewModel 已创建！
+[2025-12-26 11:19:44.205] Serial open COM8
+[2025-12-26 11:19:44.258] 串口初始化失败: System.IO.FileNotFoundException: Could not find file 'COM8'.
+File name: 'COM8'
+   at System.IO.Ports.SerialStream..ctor(String portName, Int32 baudRate, Parity parity, Int32 dataBits, StopBits stopBits, Int32 readTimeout, Int32 writeTimeout, Handshake handshake, Boolean dtrEnable, Boolean rtsEnable, Boolean discardNull, Byte parityReplace)
+   at System.IO.Ports.SerialPort.Open()
+   at RAM100_PRISM_2.ViewModels.AutoRightWidgetViewModel.InitMoter() in X:\Software\MCRI_RAM\RAM100_PRISM_2 - 副本\RAM100_PRISM_2\ViewModels\AutoRightWidgetViewModel.cs:line 875
+[2025-12-26 11:19:46.176] 开始刷新预设列表
+[2025-12-26 11:19:46.179] 预设文件夹路径: X:\Software\MCRI_RAM\RAM100_PRISM_2 - 副本\RAM100_PRISM_2\bin\Debug\net6.0-windows\presets
+[2025-12-26 11:19:46.185] 找到 6 个预设文件
+[2025-12-26 11:19:46.389] 加载预设成功: 500公里火箭弹配方
+[2025-12-26 11:19:46.404] 加载预设成功: 900公里霹雳17
+[2025-12-26 11:19:46.419] 加载预设成功: HTPB代料
+[2025-12-26 11:19:46.435] 加载预设成功: 300代料1
+[2025-12-26 11:19:46.440] 加载预设成功: 预设 1
+[2025-12-26 11:19:46.445] 加载预设成功: 预设 6
+[2025-12-26 11:19:46.450] 开始加载预设详情
+[2025-12-26 11:19:46.453] 加载预设文件: X:\Software\MCRI_RAM\RAM100_PRISM_2 - 副本\RAM100_PRISM_2\bin\Debug\net6.0-windows\presets\500公里火箭弹配方.json
+[2025-12-26 11:19:46.456] 找到 2 个时间段
+[2025-12-26 11:19:46.459] 添加阶段: 阶段1: 5分钟, 频率: 61.5Hz, 强度: 24%
+[2025-12-26 11:19:46.462] 添加阶段: 阶段2: 5分钟, 频率: 62Hz, 强度: 5%
+[2025-12-26 11:19:46.465] 成功加载 2 个阶段详情
+[2025-12-26 11:19:46.468] 默认选中第一个预设: 500公里火箭弹配方
